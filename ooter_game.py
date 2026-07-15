@@ -3,7 +3,7 @@ from random import randint
 from pygame import *
 from time import time as timer
 clock = time.Clock()
-FPS = 60
+FPS = 120
 
 mixer.init()
 font.init()
